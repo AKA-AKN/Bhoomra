@@ -1,0 +1,50 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+terratorch/
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# PyTorch / Lightning checkpoints
+*.ckpt
+*.pt
+
+# Data and outputs
+outputs/
+decoded_masks/
+*.tif
+*.npy
+
+# Logs
+*.log
+*.csv
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables
+.env
+
+# MacOS files
+.DS_Store
+
+# Ignore everything in data folder
+/data/*
+
+# Ignore specific large zip file
+/track1-india-al-impact-gen-ai-hackathon.zip
